@@ -1,0 +1,3626 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anandaraj Ganesan - Senior Mechanical Design & Product Automation Engineer | Portfolio</title>
+<style>
+/* ============================================================
+   ROOT VARIABLES & RESET
+   ============================================================ */
+:root {
+  --primary: #2E5E8E;
+  --primary-dark: #1e3f63;
+  --primary-light: #4a7fba;
+  --charcoal: #2C2C2C;
+  --neutral: #6F6F6F;
+  --light-gray: #F5F5F5;
+  --white: #FFFFFF;
+  --green: #3BA55D;
+  --green-light: #4cce73;
+  --border: #dde4ec;
+  --shadow: rgba(46, 94, 142, 0.12);
+  --shadow-lg: rgba(46, 94, 142, 0.22);
+  --font-heading: 'Inter', 'Source Sans Pro', -apple-system, sans-serif;
+  --font-body: 'Open Sans', 'Roboto', -apple-system, sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; font-size: 16px; }
+
+body {
+  font-family: var(--font-body);
+  color: var(--charcoal);
+  background: var(--white);
+  line-height: 1.7;
+  overflow-x: hidden;
+}
+
+/* ============================================================
+   TYPOGRAPHY
+   ============================================================ */
+h1, h2, h3, h4, h5 {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+}
+
+h1 { font-size: clamp(2rem, 5vw, 3.5rem); }
+h2 { font-size: clamp(1.6rem, 3.5vw, 2.4rem); }
+h3 { font-size: clamp(1.2rem, 2.5vw, 1.6rem); }
+h4 { font-size: 1.1rem; }
+
+p { color: var(--neutral); font-size: 0.97rem; }
+
+a { color: var(--primary); text-decoration: none; transition: color 0.2s; }
+a:hover { color: var(--primary-dark); }
+
+/* ============================================================
+   UTILITY CLASSES
+   ============================================================ */
+.container {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.section {
+  padding: 90px 0;
+}
+
+.section-alt {
+  background: var(--light-gray);
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.section-tag {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--primary);
+  background: rgba(46,94,142,0.08);
+  border: 1px solid rgba(46,94,142,0.2);
+  padding: 4px 14px;
+  border-radius: 2px;
+  margin-bottom: 14px;
+}
+
+.section-header h2 {
+  color: var(--charcoal);
+  margin-bottom: 14px;
+}
+
+.section-header p {
+  max-width: 640px;
+  margin: 0 auto;
+  font-size: 1rem;
+}
+
+.divider {
+  width: 56px;
+  height: 3px;
+  background: linear-gradient(90deg, var(--primary), var(--green));
+  margin: 16px auto 0;
+  border-radius: 2px;
+}
+
+.badge {
+  display: inline-block;
+  background: var(--primary);
+  color: var(--white);
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 2px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.badge-green {
+  background: var(--green);
+}
+
+/* ============================================================
+   NAVIGATION
+   ============================================================ */
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  background: rgba(44,44,44,0.97);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+  transition: all 0.3s ease;
+}
+
+nav.scrolled {
+  box-shadow: 0 4px 30px rgba(0,0,0,0.25);
+}
+
+.nav-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 64px;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.nav-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.nav-logo {
+  width: 36px;
+  height: 36px;
+  background: var(--primary);
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 900;
+  font-size: 1rem;
+  color: white;
+  font-family: var(--font-heading);
+  letter-spacing: -0.05em;
+}
+
+.nav-name {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: var(--white);
+  letter-spacing: -0.01em;
+}
+
+.nav-title-small {
+  font-size: 0.68rem;
+  color: #9ab;
+  font-weight: 400;
+  letter-spacing: 0.04em;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 0;
+  align-items: center;
+}
+
+.nav-links a {
+  color: rgba(255,255,255,0.72);
+  font-size: 0.78rem;
+  font-weight: 500;
+  padding: 6px 11px;
+  border-radius: 3px;
+  transition: all 0.2s;
+  letter-spacing: 0.02em;
+  font-family: var(--font-heading);
+  display: block;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: var(--white);
+  background: rgba(46,94,142,0.35);
+}
+
+.nav-cta {
+  background: var(--primary) !important;
+  color: var(--white) !important;
+  border-radius: 3px !important;
+  padding: 7px 16px !important;
+}
+
+.nav-cta:hover {
+  background: var(--primary-light) !important;
+}
+
+/* Hamburger */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+  padding: 8px;
+  border: none;
+  background: transparent;
+}
+
+.hamburger span {
+  display: block;
+  width: 24px;
+  height: 2px;
+  background: var(--white);
+  transition: all 0.3s;
+}
+
+.hamburger.open span:nth-child(1) { transform: rotate(45deg) translate(5px, 5px); }
+.hamburger.open span:nth-child(2) { opacity: 0; }
+.hamburger.open span:nth-child(3) { transform: rotate(-45deg) translate(5px, -5px); }
+
+.mobile-menu {
+  display: none;
+  background: rgba(28,28,28,0.98);
+  padding: 1rem 2rem 1.5rem;
+  border-top: 1px solid rgba(255,255,255,0.06);
+}
+
+.mobile-menu.open { display: block; }
+
+.mobile-menu a {
+  display: block;
+  color: rgba(255,255,255,0.8);
+  padding: 10px 0;
+  font-size: 0.88rem;
+  font-family: var(--font-heading);
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+}
+
+/* ============================================================
+   HERO SECTION
+   ============================================================ */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  position: relative;
+  background: var(--charcoal);
+  overflow: hidden;
+}
+
+/* Blueprint grid background */
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background-image:
+    linear-gradient(rgba(46,94,142,0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(46,94,142,0.08) 1px, transparent 1px),
+    linear-gradient(rgba(46,94,142,0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(46,94,142,0.04) 1px, transparent 1px);
+  background-size: 80px 80px, 80px 80px, 20px 20px, 20px 20px;
+  animation: gridDrift 40s linear infinite;
+}
+
+@keyframes gridDrift {
+  0% { background-position: 0 0, 0 0, 0 0, 0 0; }
+  100% { background-position: 80px 80px, 80px 80px, 20px 20px, 20px 20px; }
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(14,22,35,0.92) 0%, rgba(46,94,142,0.18) 60%, rgba(14,22,35,0.85) 100%);
+  z-index: 1;
+}
+
+/* Corner accents */
+.hero-corner {
+  position: absolute;
+  width: 180px;
+  height: 180px;
+  border: 1px solid rgba(46,94,142,0.35);
+  z-index: 2;
+}
+
+.hero-corner-tl { top: 40px; left: 40px; border-right: none; border-bottom: none; }
+.hero-corner-br { bottom: 40px; right: 40px; border-left: none; border-top: none; }
+
+.hero-content {
+  position: relative;
+  z-index: 3;
+  width: 100%;
+  padding-top: 80px;
+}
+
+.hero-inner {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.hero-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.hero-eyebrow-line {
+  width: 40px;
+  height: 1px;
+  background: var(--primary-light);
+}
+
+.hero-eyebrow-text {
+  font-size: 0.72rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--primary-light);
+  font-weight: 600;
+  font-family: var(--font-heading);
+}
+
+.hero-name {
+  color: var(--white);
+  margin-bottom: 10px;
+  font-size: clamp(2.2rem, 5.5vw, 4rem);
+}
+
+.hero-name span {
+  color: var(--primary-light);
+}
+
+.hero-title {
+  font-size: clamp(1rem, 2.2vw, 1.35rem);
+  font-weight: 600;
+  color: rgba(255,255,255,0.88);
+  font-family: var(--font-heading);
+  margin-bottom: 8px;
+  letter-spacing: 0.01em;
+}
+
+.hero-subtitle {
+  font-size: 0.9rem;
+  color: rgba(255,255,255,0.5);
+  letter-spacing: 0.08em;
+  margin-bottom: 28px;
+}
+
+.hero-tagline {
+  font-size: clamp(0.95rem, 1.8vw, 1.15rem);
+  color: rgba(255,255,255,0.72);
+  font-style: italic;
+  border-left: 3px solid var(--primary);
+  padding-left: 18px;
+  margin-bottom: 48px;
+  max-width: 600px;
+  line-height: 1.6;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 64px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 13px 28px;
+  border-radius: 3px;
+  font-size: 0.88rem;
+  font-weight: 700;
+  font-family: var(--font-heading);
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  transition: all 0.25s;
+  border: none;
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: var(--white);
+  box-shadow: 0 4px 20px rgba(46,94,142,0.4);
+}
+
+.btn-primary:hover {
+  background: var(--primary-light);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 30px rgba(46,94,142,0.5);
+  color: white;
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--white);
+  border: 1px solid rgba(255,255,255,0.35);
+}
+
+.btn-outline:hover {
+  background: rgba(255,255,255,0.08);
+  border-color: rgba(255,255,255,0.6);
+  color: white;
+}
+
+/* KPI Cards */
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 2px;
+  background: rgba(46,94,142,0.15);
+  border: 1px solid rgba(46,94,142,0.25);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.kpi-card {
+  background: rgba(255,255,255,0.04);
+  padding: 22px 18px;
+  text-align: center;
+  position: relative;
+  transition: background 0.3s;
+}
+
+.kpi-card:hover {
+  background: rgba(46,94,142,0.18);
+}
+
+.kpi-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, var(--primary), var(--green));
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.kpi-card:hover::before { opacity: 1; }
+
+.kpi-value {
+  display: block;
+  font-size: clamp(1.5rem, 2.5vw, 2.2rem);
+  font-weight: 800;
+  color: var(--white);
+  font-family: var(--font-heading);
+  line-height: 1;
+  margin-bottom: 6px;
+}
+
+.kpi-value span {
+  color: var(--green);
+}
+
+.kpi-label {
+  display: block;
+  font-size: 0.7rem;
+  color: rgba(255,255,255,0.55);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  line-height: 1.4;
+}
+
+/* ============================================================
+   ABOUT SECTION
+   ============================================================ */
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: start;
+}
+
+.about-left p {
+  margin-bottom: 18px;
+  line-height: 1.8;
+  font-size: 0.97rem;
+}
+
+.about-left p:first-of-type::first-letter {
+  font-size: 3.2em;
+  font-weight: 900;
+  color: var(--primary);
+  float: left;
+  line-height: 0.75;
+  margin-right: 10px;
+  margin-top: 6px;
+  font-family: var(--font-heading);
+}
+
+.about-stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-top: 28px;
+}
+
+.about-stat {
+  text-align: center;
+  background: var(--light-gray);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 20px 14px;
+}
+
+.about-stat-val {
+  font-size: 1.9rem;
+  font-weight: 800;
+  color: var(--primary);
+  font-family: var(--font-heading);
+  display: block;
+}
+
+.about-stat-label {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--neutral);
+  display: block;
+  margin-top: 4px;
+}
+
+.identity-box {
+  background: var(--charcoal);
+  border-radius: 4px;
+  padding: 36px 32px;
+  border-left: 4px solid var(--primary);
+  position: relative;
+  overflow: hidden;
+}
+
+.identity-box::before {
+  content: '"';
+  position: absolute;
+  top: -20px;
+  right: 24px;
+  font-size: 120px;
+  color: rgba(46,94,142,0.15);
+  font-family: Georgia, serif;
+  line-height: 1;
+}
+
+.identity-box h3 {
+  color: var(--white);
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  margin-bottom: 20px;
+  color: var(--primary-light);
+}
+
+.identity-quote {
+  font-size: 1.12rem;
+  color: var(--white);
+  font-style: italic;
+  line-height: 1.65;
+  margin-bottom: 28px;
+  font-family: var(--font-heading);
+  font-weight: 400;
+}
+
+.about-bullets {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.about-bullets li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.88rem;
+  color: rgba(255,255,255,0.8);
+}
+
+.about-bullets li::before {
+  content: '';
+  width: 6px;
+  height: 6px;
+  background: var(--green);
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+/* ============================================================
+   TECHNICAL SKILLS SECTION
+   ============================================================ */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+.skill-category {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 28px 24px;
+  box-shadow: 0 2px 16px var(--shadow);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.skill-category:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 32px var(--shadow-lg);
+}
+
+.skill-cat-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 22px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--border);
+}
+
+.skill-cat-icon {
+  width: 40px;
+  height: 40px;
+  background: rgba(46,94,142,0.1);
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  flex-shrink: 0;
+}
+
+.skill-cat-header h4 {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--primary);
+  font-weight: 700;
+}
+
+.skill-items { display: flex; flex-direction: column; gap: 13px; }
+
+/* .skill-item { } */
+
+.skill-name-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 5px;
+}
+
+.skill-name {
+  font-size: 0.85rem;
+  color: var(--charcoal);
+  font-weight: 600;
+  font-family: var(--font-heading);
+}
+
+.skill-level-text {
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--neutral);
+  font-weight: 600;
+}
+
+.skill-bar-bg {
+  height: 5px;
+  background: var(--light-gray);
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.skill-bar-fill {
+  height: 100%;
+  border-radius: 3px;
+  background: linear-gradient(90deg, var(--primary), var(--primary-light));
+  width: 0;
+  transition: width 1.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* .skill-bar-fill.animate { } */
+
+/* Stars variant */
+.skill-stars {
+  display: flex;
+  gap: 3px;
+}
+
+.star {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--border);
+}
+
+.star.filled { background: var(--primary); }
+.star.half { background: linear-gradient(90deg, var(--primary) 50%, var(--border) 50%); }
+
+/* ============================================================
+   ENGINEERING COMPETENCIES
+   ============================================================ */
+.competencies-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+}
+
+.comp-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 28px 22px;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s;
+}
+
+.comp-card::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--primary), var(--primary-light));
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.35s;
+}
+
+.comp-card:hover {
+  box-shadow: 0 8px 32px var(--shadow-lg);
+  transform: translateY(-3px);
+}
+
+.comp-card:hover::after { transform: scaleX(1); }
+
+.comp-icon {
+  font-size: 2rem;
+  margin-bottom: 16px;
+  display: block;
+}
+
+.comp-card h4 {
+  font-size: 0.95rem;
+  color: var(--charcoal);
+  margin-bottom: 10px;
+  font-family: var(--font-heading);
+}
+
+.comp-card p {
+  font-size: 0.82rem;
+  line-height: 1.65;
+}
+
+/* ============================================================
+   CASE STUDIES
+   ============================================================ */
+.case-studies-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+.case-study {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0 2px 20px var(--shadow);
+  transition: box-shadow 0.3s;
+}
+
+.case-study:hover {
+  box-shadow: 0 8px 40px var(--shadow-lg);
+}
+
+.case-study-header {
+  background: var(--charcoal);
+  padding: 28px 32px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  position: relative;
+  overflow: hidden;
+}
+
+.case-study-header::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(46,94,142,0.35) 0%, transparent 60%);
+}
+
+.case-num {
+  font-size: 3rem;
+  font-weight: 900;
+  color: rgba(46,94,142,0.25);
+  font-family: var(--font-heading);
+  line-height: 1;
+  flex-shrink: 0;
+  position: relative;
+}
+
+.case-header-text {
+  position: relative;
+}
+
+.case-study-header h3 {
+  color: var(--white);
+  font-size: clamp(1rem, 2vw, 1.3rem);
+  margin-bottom: 6px;
+}
+
+.case-tags {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.case-tag {
+  font-size: 0.68rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--primary-light);
+  background: rgba(46,94,142,0.2);
+  padding: 3px 10px;
+  border-radius: 2px;
+  border: 1px solid rgba(46,94,142,0.3);
+}
+
+.case-body {
+  padding: 32px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+}
+
+/* .case-detail { } */
+
+.case-detail h5 {
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  color: var(--primary);
+  font-weight: 700;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.case-detail h5::before {
+  content: '';
+  width: 16px;
+  height: 1px;
+  background: var(--primary);
+}
+
+.case-detail p, .case-detail li {
+  font-size: 0.86rem;
+  line-height: 1.75;
+  color: var(--neutral);
+}
+
+.case-detail ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.case-detail ul li {
+  padding-left: 16px;
+  position: relative;
+}
+
+.case-detail ul li::before {
+  content: '→';
+  position: absolute;
+  left: 0;
+  color: var(--primary);
+  font-size: 0.8rem;
+}
+
+.case-kpis {
+  grid-column: 1 / -1;
+  background: var(--light-gray);
+  border-radius: 4px;
+  padding: 24px 28px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.case-kpi {
+  text-align: center;
+  padding: 16px 10px;
+  background: var(--white);
+  border-radius: 4px;
+  border: 1px solid var(--border);
+  position: relative;
+  overflow: hidden;
+}
+
+.case-kpi::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 2px;
+  background: var(--green);
+}
+
+.case-kpi-val {
+  display: block;
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: var(--green);
+  font-family: var(--font-heading);
+  line-height: 1;
+  margin-bottom: 5px;
+}
+
+.case-kpi-label {
+  display: block;
+  font-size: 0.72rem;
+  color: var(--neutral);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  line-height: 1.4;
+}
+
+/* ============================================================
+   DESIGN METHODOLOGY
+   ============================================================ */
+.methodology-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: start;
+}
+
+.method-blocks {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.method-block {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--primary);
+  border-radius: 4px;
+  padding: 22px 24px;
+  transition: all 0.3s;
+}
+
+.method-block:hover {
+  box-shadow: 0 4px 20px var(--shadow);
+  transform: translateX(4px);
+}
+
+.method-block h4 {
+  color: var(--primary);
+  margin-bottom: 8px;
+  font-size: 1rem;
+}
+
+.method-block p {
+  font-size: 0.85rem;
+  line-height: 1.7;
+}
+
+/* Workflow diagram */
+.workflow-diagram {
+  background: var(--charcoal);
+  border-radius: 6px;
+  padding: 32px 24px;
+}
+
+.workflow-diagram h4 {
+  color: var(--white);
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  margin-bottom: 28px;
+  color: var(--primary-light);
+}
+
+.workflow-steps {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.workflow-step {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  position: relative;
+}
+
+.workflow-step:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  left: 20px;
+  top: 44px;
+  width: 1px;
+  height: calc(100% - 4px);
+  background: rgba(46,94,142,0.4);
+  border-left: 1px dashed rgba(46,94,142,0.6);
+}
+
+.step-dot {
+  width: 40px;
+  height: 40px;
+  background: var(--primary);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.75rem;
+  font-weight: 800;
+  color: white;
+  flex-shrink: 0;
+  z-index: 1;
+  font-family: var(--font-heading);
+}
+
+.step-content {
+  padding-bottom: 24px;
+}
+
+.step-content h5 {
+  color: var(--white);
+  font-size: 0.9rem;
+  margin-bottom: 4px;
+}
+
+.step-content p {
+  color: rgba(255,255,255,0.5);
+  font-size: 0.8rem;
+  line-height: 1.5;
+}
+
+/* ============================================================
+   AUTOMATION ENGINEERING
+   ============================================================ */
+.auto-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+}
+
+.auto-features {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.auto-feature {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 22px 22px;
+  display: flex;
+  gap: 18px;
+  align-items: flex-start;
+  transition: all 0.3s;
+}
+
+.auto-feature:hover {
+  border-color: var(--primary);
+  box-shadow: 0 4px 20px var(--shadow);
+}
+
+.auto-feature-icon {
+  width: 44px;
+  height: 44px;
+  background: rgba(46,94,142,0.1);
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.3rem;
+  flex-shrink: 0;
+}
+
+.auto-feature h4 {
+  font-size: 0.95rem;
+  color: var(--charcoal);
+  margin-bottom: 5px;
+}
+
+.auto-feature p {
+  font-size: 0.82rem;
+  line-height: 1.6;
+}
+
+/* Pipeline diagram */
+.pipeline-container {
+  background: var(--charcoal);
+  border-radius: 6px;
+  padding: 32px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.pipeline-container h4 {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  color: var(--primary-light);
+  margin-bottom: 28px;
+}
+
+.pipeline {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  align-items: stretch;
+}
+
+.pipeline-node {
+  background: rgba(46,94,142,0.2);
+  border: 1px solid rgba(46,94,142,0.4);
+  border-radius: 4px;
+  padding: 14px 20px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  transition: background 0.3s;
+}
+
+.pipeline-node:hover {
+  background: rgba(46,94,142,0.35);
+}
+
+.pipeline-node-icon {
+  font-size: 1.2rem;
+  width: 36px;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.pipeline-node-text h5 {
+  color: var(--white);
+  font-size: 0.9rem;
+  margin-bottom: 2px;
+}
+
+.pipeline-node-text p {
+  color: rgba(255,255,255,0.5);
+  font-size: 0.75rem;
+}
+
+.pipeline-arrow {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 28px;
+}
+
+.pipeline-arrow svg {
+  color: rgba(46,94,142,0.6);
+}
+
+/* ============================================================
+   LEADERSHIP
+   ============================================================ */
+.leadership-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+}
+
+.lead-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 30px 22px;
+  text-align: center;
+  transition: all 0.3s;
+  position: relative;
+  overflow: hidden;
+}
+
+.lead-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--primary), var(--green));
+}
+
+.lead-card:hover {
+  box-shadow: 0 8px 32px var(--shadow-lg);
+  transform: translateY(-4px);
+}
+
+.lead-icon {
+  font-size: 2.2rem;
+  margin-bottom: 14px;
+  display: block;
+}
+
+.lead-value {
+  display: block;
+  font-size: 2.2rem;
+  font-weight: 900;
+  color: var(--primary);
+  font-family: var(--font-heading);
+  margin-bottom: 6px;
+  line-height: 1;
+}
+
+.lead-label {
+  font-size: 0.82rem;
+  color: var(--charcoal);
+  font-weight: 600;
+  margin-bottom: 10px;
+  display: block;
+}
+
+.lead-desc {
+  font-size: 0.8rem;
+  color: var(--neutral);
+  line-height: 1.6;
+}
+
+/* ============================================================
+   INTERNATIONAL PROFILE
+   ============================================================ */
+.intl-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: start;
+}
+
+.intl-features {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.intl-feature {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 22px 24px;
+  display: flex;
+  gap: 18px;
+  align-items: flex-start;
+}
+
+.intl-feature-icon {
+  font-size: 1.6rem;
+  flex-shrink: 0;
+  width: 44px;
+  text-align: center;
+}
+
+.intl-feature h4 {
+  font-size: 0.95rem;
+  color: var(--charcoal);
+  margin-bottom: 5px;
+}
+
+.intl-feature p {
+  font-size: 0.84rem;
+  line-height: 1.65;
+}
+
+.lang-box {
+  background: var(--charcoal);
+  border-radius: 6px;
+  padding: 32px 28px;
+}
+
+.lang-box h4 {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  color: var(--primary-light);
+  margin-bottom: 28px;
+}
+
+.lang-items {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+/* .lang-item {} */
+
+.lang-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.lang-name {
+  font-weight: 700;
+  color: var(--white);
+  font-size: 1rem;
+  font-family: var(--font-heading);
+}
+
+.lang-level {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 2px;
+}
+
+.lang-level.native { background: var(--green); color: white; }
+.lang-level.c1 { background: var(--primary); color: white; }
+.lang-level.progress { background: rgba(46,94,142,0.25); color: var(--primary-light); border: 1px solid rgba(46,94,142,0.4); }
+
+.lang-bar-bg {
+  height: 6px;
+  background: rgba(255,255,255,0.1);
+  border-radius: 3px;
+  overflow: hidden;
+  margin-bottom: 6px;
+}
+
+.lang-bar-fill {
+  height: 100%;
+  border-radius: 3px;
+  background: linear-gradient(90deg, var(--primary), var(--green));
+  transition: width 1.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.lang-note {
+  font-size: 0.73rem;
+  color: rgba(255,255,255,0.45);
+}
+
+.relocation-box {
+  margin-top: 28px;
+  background: rgba(59,165,93,0.12);
+  border: 1px solid rgba(59,165,93,0.3);
+  border-radius: 4px;
+  padding: 18px 22px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.relocation-box p {
+  font-size: 0.88rem;
+  color: rgba(255,255,255,0.8);
+}
+
+.relocation-box strong {
+  color: var(--green);
+}
+
+/* ============================================================
+   EXECUTIVE SUMMARY
+   ============================================================ */
+.exec-summary {
+  background: var(--charcoal);
+  color: var(--white);
+}
+
+.exec-inner {
+  background: var(--white);
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+}
+
+.exec-top {
+  background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 60%, #3a6fa5 100%);
+  padding: 40px 48px;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 32px;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.exec-top::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255,255,255,0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.04) 1px, transparent 1px);
+  background-size: 30px 30px;
+}
+
+.exec-name {
+  font-size: clamp(1.5rem, 3vw, 2.2rem);
+  font-weight: 900;
+  color: var(--white);
+  margin-bottom: 6px;
+  position: relative;
+}
+
+.exec-title-text {
+  font-size: 1rem;
+  color: rgba(255,255,255,0.85);
+  font-family: var(--font-heading);
+  font-weight: 500;
+  position: relative;
+}
+
+.exec-years-box {
+  background: rgba(255,255,255,0.12);
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 4px;
+  padding: 20px 28px;
+  text-align: center;
+  position: relative;
+}
+
+.exec-years-val {
+  display: block;
+  font-size: 3rem;
+  font-weight: 900;
+  color: var(--white);
+  font-family: var(--font-heading);
+  line-height: 1;
+}
+
+.exec-years-label {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: rgba(255,255,255,0.65);
+}
+
+.exec-body {
+  padding: 40px 48px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+
+.exec-section h4 {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  color: var(--primary);
+  font-weight: 700;
+  margin-bottom: 16px;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 8px;
+}
+
+.exec-section p {
+  font-size: 0.88rem;
+  line-height: 1.75;
+}
+
+.exec-section ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.exec-section ul li {
+  font-size: 0.85rem;
+  color: var(--neutral);
+  padding-left: 18px;
+  position: relative;
+  line-height: 1.6;
+}
+
+.exec-section ul li::before {
+  content: '■';
+  position: absolute;
+  left: 0;
+  color: var(--primary);
+  font-size: 0.5rem;
+  top: 6px;
+}
+
+.exec-roles {
+  grid-column: 1 / -1;
+  background: var(--light-gray);
+  border-radius: 4px;
+  padding: 24px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.exec-role {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--charcoal);
+  font-family: var(--font-heading);
+}
+
+.exec-role::before {
+  content: '';
+  width: 10px;
+  height: 10px;
+  background: var(--primary);
+  border-radius: 2px;
+  flex-shrink: 0;
+}
+
+.exec-footer {
+  background: var(--light-gray);
+  padding: 20px 48px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid var(--border);
+}
+
+.exec-footer p {
+  font-size: 0.82rem;
+  color: var(--neutral);
+}
+
+.exec-footer strong {
+  color: var(--charcoal);
+}
+
+/* ============================================================
+   CONTACT SECTION
+   ============================================================ */
+.contact-section {
+  background: var(--charcoal);
+  padding: 90px 0;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.contact-left h2 {
+  color: var(--white);
+  margin-bottom: 16px;
+}
+
+.contact-left p {
+  color: rgba(255,255,255,0.6);
+  font-size: 1rem;
+  line-height: 1.75;
+  margin-bottom: 24px;
+}
+
+.contact-closing {
+  font-size: 1.05rem;
+  color: rgba(255,255,255,0.85);
+  border-left: 3px solid var(--green);
+  padding-left: 18px;
+  font-style: italic;
+  line-height: 1.6;
+}
+
+.contact-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.contact-card {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 4px;
+  padding: 20px 24px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  transition: all 0.3s;
+  cursor: pointer;
+}
+
+.contact-card:hover {
+  background: rgba(46,94,142,0.25);
+  border-color: rgba(46,94,142,0.4);
+  transform: translateX(4px);
+}
+
+.contact-card-icon {
+  font-size: 1.4rem;
+  width: 44px;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.contact-card-label {
+  display: block;
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--primary-light);
+  font-weight: 700;
+  margin-bottom: 3px;
+}
+
+.contact-card-value {
+  display: block;
+  color: var(--white);
+  font-size: 0.95rem;
+  font-family: var(--font-heading);
+  font-weight: 500;
+}
+
+/* ============================================================
+   FOOTER
+   ============================================================ */
+footer {
+  background: #1a1a1a;
+  padding: 28px 0;
+  border-top: 1px solid rgba(255,255,255,0.06);
+}
+
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+footer p {
+  font-size: 0.8rem;
+  color: rgba(255,255,255,0.35);
+}
+
+.footer-divider {
+  width: 1px;
+  height: 20px;
+  background: rgba(255,255,255,0.1);
+}
+
+/* ============================================================
+   SCROLL ANIMATIONS
+   ============================================================ */
+.fade-up {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.fade-up.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.fade-up-delay-1 { transition-delay: 0.1s; }
+.fade-up-delay-2 { transition-delay: 0.2s; }
+.fade-up-delay-3 { transition-delay: 0.3s; }
+.fade-up-delay-4 { transition-delay: 0.4s; }
+
+/* ============================================================
+   PRINT STYLES
+   ============================================================ */
+@media print {
+  nav, .hero-bg, .hero-overlay, .hero-corner,
+  .hero-actions, .btn { display: none !important; }
+
+  body { font-size: 11pt; }
+  .section { padding: 40px 0; page-break-inside: avoid; }
+  .hero { min-height: auto; background: white; color: black; padding: 40px 0; }
+  .hero-name { color: var(--charcoal); }
+  .hero-tagline { color: var(--neutral); border-left-color: var(--primary); }
+  .kpi-grid { background: white; border: 1px solid #ddd; }
+  .kpi-card { background: white; }
+  .kpi-value { color: var(--primary); }
+  .kpi-label { color: var(--neutral); }
+  .case-study { page-break-inside: avoid; }
+  .exec-inner { box-shadow: none; border: 1px solid #ddd; }
+  .contact-section { background: var(--light-gray); }
+  .contact-left h2 { color: var(--charcoal); }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+
+  @page { margin: 1.5cm; }
+}
+
+/* ============================================================
+   RESPONSIVE
+   ============================================================ */
+@media (max-width: 1100px) {
+  .kpi-grid { grid-template-columns: repeat(3, 1fr); }
+  .competencies-grid { grid-template-columns: repeat(2, 1fr); }
+  .skills-grid { grid-template-columns: repeat(2, 1fr); }
+  .leadership-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 900px) {
+  .nav-links { display: none; }
+  .hamburger { display: flex; }
+
+  .about-grid,
+  .methodology-grid,
+  .auto-grid,
+  .intl-grid,
+  .contact-grid { grid-template-columns: 1fr; gap: 32px; }
+
+  .case-body { grid-template-columns: 1fr; }
+  .case-kpis { grid-template-columns: repeat(2, 1fr); }
+
+  .exec-top { grid-template-columns: 1fr; }
+  .exec-body { grid-template-columns: 1fr; padding: 32px; }
+  .exec-roles { grid-template-columns: repeat(2, 1fr); }
+  .exec-footer { flex-direction: column; gap: 12px; text-align: center; padding: 20px 32px; }
+}
+
+@media (max-width: 640px) {
+  .section { padding: 60px 0; }
+  .kpi-grid { grid-template-columns: repeat(2, 1fr); }
+  .competencies-grid, .skills-grid, .leadership-grid { grid-template-columns: 1fr; }
+  .case-kpis { grid-template-columns: 1fr; }
+  .about-stats { grid-template-columns: 1fr 1fr; }
+  .exec-roles { grid-template-columns: 1fr; }
+  .hero-corner { display: none; }
+
+  .exec-top { padding: 28px 24px; }
+  .exec-body { padding: 24px; }
+  .exec-footer { padding: 16px 24px; }
+}
+</style>
+</head>
+<body>
+
+<!-- ============================================================
+     NAVIGATION
+     ============================================================ -->
+<nav id="mainNav">
+  <div class="nav-inner">
+    <div class="nav-brand">
+      <div class="nav-logo">ME</div>
+      <div>
+        <div class="nav-name">Mechanical Engineer</div>
+        <div class="nav-title-small">Design & Automation Specialist</div>
+      </div>
+    </div>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" class="active">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#competencies">Competencies</a></li>
+      <li><a href="#casestudies">Case Studies</a></li>
+      <li><a href="#methodology">Methodology</a></li>
+      <li><a href="#automation">Automation</a></li>
+      <li><a href="#leadership">Leadership</a></li>
+      <li><a href="#international">International</a></li>
+      <li><a href="#summary">Summary</a></li>
+      <li><a href="#contact" class="nav-cta">Contact</a></li>
+    </ul>
+
+    <button class="hamburger" id="hamburger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Technical Skills</a>
+    <a href="#competencies">Competencies</a>
+    <a href="#casestudies">Case Studies</a>
+    <a href="#methodology">Methodology</a>
+    <a href="#automation">Automation</a>
+    <a href="#leadership">Leadership</a>
+    <a href="#international">International Profile</a>
+    <a href="#summary">Executive Summary</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+
+<!-- ============================================================
+     HERO
+     ============================================================ -->
+<section class="hero" id="home">
+  <div class="hero-bg"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-corner hero-corner-tl"></div>
+  <div class="hero-corner hero-corner-br"></div>
+
+  <div class="hero-content">
+    <div class="hero-inner">
+      <div class="hero-eyebrow">
+        <div class="hero-eyebrow-line"></div>
+        <span class="hero-eyebrow-text">Engineering Portfolio — Senior Specialist</span>
+        <div class="hero-eyebrow-line"></div>
+      </div>
+
+      <h1 class="hero-name">Anandaraj <span>Ganesan</span></h1>
+      <div class="hero-title">Mechanical Design & Product Automation Engineer</div>
+      <div class="hero-subtitle">Heavy Industrial Systems &nbsp;|&nbsp; Parametric Design &nbsp;|&nbsp; Engineering Automation</div>
+
+      <p class="hero-tagline">
+        "Designing industrial systems with precision, automating engineering processes with purpose."
+      </p>
+
+      <div class="hero-actions">
+        <a href="#casestudies" class="btn btn-primary">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+          View Case Studies
+        </a>
+        <a href="#contact" class="btn btn-outline">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          Get In Touch
+        </a>
+        <a href="#summary" class="btn btn-outline">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          Download Profile
+        </a>
+      </div>
+
+      <!-- KPI Dashboard -->
+      <div class="kpi-grid">
+        <div class="kpi-card">
+          <span class="kpi-value">9<span>+</span></span>
+          <span class="kpi-label">Years Experience</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-value">500<span>+</span></span>
+          <span class="kpi-label">Engineering Changes Managed</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-value">400<span>+</span></span>
+          <span class="kpi-label">Engineering Drawings Delivered</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-value">5</span>
+          <span class="kpi-label">Major Engineering Systems Designed</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-value"><span>✓</span></span>
+          <span class="kpi-label">CPQ Automation Implemented</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================
+     ABOUT
+     ============================================================ -->
+<section class="section" id="about">
+  <div class="container">
+    <div class="section-header fade-up">
+      <span class="section-tag">Professional Profile</span>
+      <h2>About the Engineer</h2>
+      <div class="divider"></div>
+    </div>
+
+    <div class="about-grid">
+      <div class="about-left fade-up fade-up-delay-1">
+        <p>
+          With over nine years of intensive practice in heavy industrial mechanical design and engineering automation, I bring a disciplined approach to every system I build, every drawing I release, and every automation workflow I architect. My career has been defined by working at the intersection of precision CAD engineering and intelligent product configuration — domains where both technical depth and process maturity are non-negotiable.
+        </p>
+        <p>
+          I have delivered complex mechanical packages for industrial sectors including cement production, water treatment infrastructure, material handling, and industrial filtration — environments where dimensional tolerances, fabrication compliance, and lifecycle documentation are as critical as the design itself.
+        </p>
+        <p>
+          My automation engineering work — particularly the implementation of Autodesk Inventor iLogic and CPQ-integrated parametric design pipelines — has measurably reduced engineering configuration lead times and human error in BOM and drawing deliverables. I design automation systems as carefully as I design mechanical components: with traceability, validation, and production intent built in from the start.
+        </p>
+        <p>
+          I have collaborated with German engineering teams on international industrial projects, developed familiarity with DIN documentation standards, and am actively advancing toward professional proficiency in the German language. I am fully prepared to contribute in German industrial environments — professionally and culturally.
+        </p>
+
+        <div class="about-stats">
+          <div class="about-stat fade-up fade-up-delay-2">
+            <span class="about-stat-val">9+</span>
+            <span class="about-stat-label">Years Industry Experience</span>
+          </div>
+          <div class="about-stat fade-up fade-up-delay-2">
+            <span class="about-stat-val">5</span>
+            <span class="about-stat-label">Industrial Sectors Served</span>
+          </div>
+          <div class="about-stat fade-up fade-up-delay-3">
+            <span class="about-stat-val">85%</span>
+            <span class="about-stat-label">Config. Time Reduction Achieved</span>
+          <div class="about-stat fade-up fade-up-delay-3">
+            <span class="about-stat-val">8</span>
+            <span class="about-stat-label">Engineering Procedures Authored</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="fade-up fade-up-delay-2">
+        <div class="identity-box">
+          <h3>Core Identity Statement</h3>
+          <p class="identity-quote">
+            "An engineer who designs with precision, automates with purpose, and documents with discipline."
+          </p>
+          <ul class="about-bullets">
+            <li>Industrial system design across heavy manufacturing sectors</li>
+            <li>Parametric automation via iLogic and CPQ integration</li>
+            <li>PDM/PLM environment operation and data governance</li>
+            <li>German engineering collaboration and DIN standards familiarity</li>
+            <li>End-to-end ownership from concept through fabrication release</li>
+            <li>ISO 9001 quality system participation and audit support</li>
+            <li>Cross-border project delivery in GCC and European contexts</li>
+            <li>Engineering change discipline with full traceability</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================
+     TECHNICAL SKILLS
+     ============================================================ -->
+<section class="section section-alt" id="skills">
+  <div class="container">
+    <div class="section-header fade-up">
+      <span class="section-tag">Technical Proficiency</span>
+      <h2>Technical Skills</h2>
+      <p>A comprehensive overview of engineering tools, platforms, and domain knowledge built across nine years of industrial practice.</p>
+      <div class="divider"></div>
+    </div>
+
+    <div class="skills-grid">
+
+      <!-- CAD & Mechanical Design -->
+      <div class="skill-category fade-up fade-up-delay-1">
+        <div class="skill-cat-header">
+          <div class="skill-cat-icon">⚙️</div>
+          <h4>CAD & Mechanical Design</h4>
+        </div>
+        <div class="skill-items">
+          <div class="skill-item">
+            <div class="skill-name-row">
+              <span class="skill-name">Autodesk Inventor</span>
+              <span class="skill-level-text">Expert</span>
+            </div>
+            <div class="skill-bar-bg">
+              <div class="skill-bar-fill" data-width="96"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-name-row">
+              <span class="skill-name">AutoCAD 2D/3D</span>
+              <span class="skill-level-text">Expert</span>
+            </div>
+            <div class="skill-bar-bg">
+              <div class="skill-bar-fill" data-width="95"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-name-row">
+              <span class="skill-name">SolidWorks</span>
+              <span class="skill-level-text">Advanced</span>
+            </div>
+            <div class="skill-bar-bg">
+              <div class="skill-bar-fill" data-width="82"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-name-row">
+              <span class="skill-name">Parametric Modeling</span>
+              <span class="skill-level-text">Expert</span>
+            </div>
+            <div class="skill-bar-bg">
+              <div class="skill-bar-fill" data-width="97"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-name-row">
+              <span class="skill-name">GD&T / Tolerancing</span>
+              <span class="skill-level-text">Advanced</span>
+            </div>
+            <div class="skill-bar-bg">
+              <div class="skill-bar-fill" data-width="85"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-name-row">
+              <span class="skill-name">Assembly Modeling</span>
+              <span class="skill-level-text">Expert</span>
+            </div>
+            <div class="skill-bar-bg">
+              <div class="skill-bar-fill" data-width="95"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Automation & Configuration -->
+      <div class="skill-category fade-up fade-up-delay-2">
+        <div class="skill-cat-header">
+          <div class="skill-cat-icon">🤖</div>
+          <h4>Automation & Configuration Engineering</h4>
+        </div>
+        <div class="skill-items">
+          <div class="skill-item">
+            <div class="skill-name-row">
+              <span class="skill-name">Autodesk iLogic</span>
+              <span class="skill-level-text">Expert</span>
+            </div>
+            <div class="skill-bar-bg">
+              <div class="skill-bar-fill" data-width="95"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-name-row">
+              <span class="skill-name">CPQ Integration</span>
+              <span class="skill-level-text">Advanced</span>
+            </div>
+            <div class="skill-bar-bg">
+              <div class="skill-bar-fill" data-width="88"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-name-row">
+              <span class="skill-name">Design Automation Rules</span>
+              <span class="skill-level-text">Expert</span>
+            </div>
+            <div class="skill-bar-bg">
+              <div class="skill-bar-fill" data-width="93"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-name-row">
+              <span class="skill-name">Parameter-Driven Modeling</span>
+              <span class="skill-level-text">Expert</span>
+            </div>
+            <div class="skill-bar-bg">
+              <div class="skill-bar-fill" data-width="96"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-name-row">
+              <span class="skill-name">VBA / Scripting</span>
+              <span class="skill-level-text">Proficient</span>
+            </div>
+            <div class="skill-bar-bg">
+              <div class="skill-bar-fill" data-width="75"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-name-row">
+              <span class="skill-name">BOM Automation</span>
+              <span class="skill-level-text">Advanced</span>
+            </div>
+            <div class="skill-bar-bg">
+              <div class="skill-bar-fill" data-width="90"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PLM / PDM -->
+      <div class="skill-category fade-up fade-up-delay-3">
+        <div class="skill-cat-header">
+          <div class="skill-cat-icon">🗄️</div>
+          <h4>PLM / PDM & Engineering Data Management</h4>
+        </div>
+        <div class="skill-items">
+          <div class="skill-item">
+            <div class="skill-name-row">
+              <span class="skill-name">Autodesk Vault</span>
+              <span class="skill-level-text">Expert</span>
+            </div>
+            <div class="skill-bar-bg">
+              <div class="skill-bar-fill" data-width="94"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-name-row">
+              <span class="skill-name">SAP BOM Management</span>
+              <span class="skill-level-text">Advanced</span>
+            </div>
+            <div class="skill-bar-bg">
+              <div class="skill-bar-fill" data-width="86"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-name-row">
+              <span class="skill-name">ECN / ECR Workflow</span>
+              <span class="skill-level-text">Expert</span>
+            </div>
+            <div class="skill-bar-bg">
+              <div class="skill-bar-fill" data-width="95"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-name-row">
+              <span class="skill-name">Drawing Release Management</span>
+              <span class="skill-level-text">Expert</span>
+            </div>
+            <div class="skill-bar-bg">
+              <div class="skill-bar-fill" data-width="96"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-name-row">
+              <span class="skill-name">Revision Control</span>
+              <span class="skill-level-text">Expert</span>
+            </div>
+            <div class="skill-bar-bg">
+              <div class="skill-bar-fill" data-width="97"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Industry Domain -->
+      <div class="skill-category fade-up fade-up-delay-1">
+        <div class="skill-cat-header">
+          <div class="skill-cat-icon">🏭</div>
+          <h4>Industry Domain Knowledge</h4>
+        </div>
+        <div class="skill-items">
+          <div class="skill-item">
+            <div class="skill-name-row">
+              <span class="skill-name">Cement / Clinker Systems</span>
+              <span class="skill-level-text">Expert</span>
+            </div>
+            <div class="skill-bar-bg">
+              <div class="skill-bar-fill" data-width="92"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-name-row">
+              <span class="skill-name">Water Treatment Equipment</span>
+              <span class="skill-level-text">Advanced</span>
+            </div>
+            <div class="skill-bar-bg">
+              <div class="skill-bar-fill" data-width="85"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-name-row">
+              <span class="skill-name">Material Handling Systems</span>
+              <span class="skill-level-text">Advanced</span>
+            </div>
+            <div class="skill-bar-bg">
+              <div class="skill-bar-fill" data-width="83"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-name-row">
+              <span class="skill-name">Industrial Filtration</span>
+              <span class="skill-level-text">Proficient</span>
+            </div>
+            <div class="skill-bar-bg">
+              <div class="skill-bar-fill" data-width="76"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-name-row">
+              <span class="skill-name">Structural Steel Fabrication</span>
+              <span class="skill-level-text">Advanced</span>
+            </div>
+            <div class="skill-bar-bg">
+              <div class="skill-bar-fill" data-width="87"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Engineering Standards -->
+      <div class="skill-category fade-up fade-up-delay-2">
+        <div class="skill-cat-header">
+          <div class="skill-cat-icon">📐</div>
+          <h4>Engineering Standards</h4>
+        </div>
+        <div class="skill-items">
+          <div class="skill-item">
+            <div class="skill-name-row">
+              <span class="skill-name">ISO 9001 QMS</span>
+              <span class="skill-level-text">Advanced</span>
+            </div>
+            <div class="skill-bar-bg">
+              <div class="skill-bar-fill" data-width="88"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-name-row">
+              <span class="skill-name">DIN Standards</span>
+              <span class="skill-level-text">Proficient</span>
+            </div>
+            <div class="skill-bar-bg">
+              <div class="skill-bar-fill" data-width="72"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-name-row">
+              <span class="skill-name">ASME / ANSI Standards</span>
+              <span class="skill-level-text">Advanced</span>
+            </div>
+            <div class="skill-bar-bg">
+              <div class="skill-bar-fill" data-width="84"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-name-row">
+              <span class="skill-name">Design for Manufacture (DFM)</span>
+              <span class="skill-level-text">Expert</span>
+            </div>
+            <div class="skill-bar-bg">
+              <div class="skill-bar-fill" data-width="93"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-name-row">
+              <span class="skill-name">Technical Drawing Standards</span>
+              <span class="skill-level-text">Expert</span>
+            </div>
+            <div class="skill-bar-bg">
+              <div class="skill-bar-fill" data-width="97"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Languages -->
+      <div class="skill-category fade-up fade-up-delay-3">
+        <div class="skill-cat-header">
+          <div class="skill-cat-icon">🌍</div>
+          <h4>Languages</h4>
+        </div>
+        <div class="skill-items">
+          <div class="skill-item">
+            <div class="skill-name-row">
+              <span class="skill-name">Tamil</span>
+              <span class="skill-level-text">Native</span>
+            </div>
+            <div class="skill-bar-bg">
+              <div class="skill-bar-fill" data-width="100"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-name-row">
+              <span class="skill-name">English</span>
+              <span class="skill-level-text">C1 — Professional</span>
+            </div>
+            <div class="skill-bar-bg">
+              <div class="skill-bar-fill" data-width="92"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-name-row">
+              <span class="skill-name">German</span>
+              <span class="skill-level-text">A1 → Target B1</span>
+            </div>
+            <div class="skill-bar-bg">
+              <div class="skill-bar-fill" data-width="28"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================
+     ENGINEERING COMPETENCIES
+     ============================================================ -->
+<section class="section" id="competencies">
+  <div class="container">
+    <div class="section-header fade-up">
+      <span class="section-tag">Core Competencies</span>
+      <h2>Engineering Competencies</h2>
+      <p>Seven core engineering domains where deep specialisation has been developed and validated through industrial project delivery.</p>
+      <div class="divider"></div>
+    </div>
+
+    <div class="competencies-grid">
+
+      <div class="comp-card fade-up fade-up-delay-1">
+        <span class="comp-icon">🔩</span>
+        <h4>Parametric Product Design & Variant Engineering</h4>
+        <p>Design of fully parametric CAD models enabling rapid variant generation through controlled parameter tables and iLogic rule sets. Supports configure-to-order product families across industrial equipment portfolios.</p>
+      </div>
+
+      <div class="comp-card fade-up fade-up-delay-2">
+        <span class="comp-icon">🔄</span>
+        <h4>Engineering Change Management</h4>
+        <p>End-to-end ECN/ECR workflow ownership — from change initiation and impact assessment through drawing revision, BOM update, and formal release. Over 500 engineering changes processed with full traceability.</p>
+      </div>
+
+      <div class="comp-card fade-up fade-up-delay-3">
+        <span class="comp-icon">🏗️</span>
+        <h4>Heavy Industrial System Design</h4>
+        <p>Mechanical package design for cement, water treatment, and material handling industries. Covers structural frames, rotating equipment interfaces, process vessels, and conveying systems from concept through fabrication drawing.</p>
+      </div>
+
+      <div class="comp-card fade-up fade-up-delay-4">
+        <span class="comp-icon">🏭</span>
+        <h4>Design for Manufacture (DFM)</h4>
+        <p>Integration of fabrication constraints into the design phase — weld access, machining allowances, material optimisation, and assembly sequence awareness. Reduces rework and manufacturing queries at the workshop level.</p>
+      </div>
+
+      <div class="comp-card fade-up fade-up-delay-1">
+        <span class="comp-icon">🗃️</span>
+        <h4>PDM / PLM Environment Operation</h4>
+        <p>Structured operation within Autodesk Vault and SAP PLM environments — managing file lifecycles, revision states, BOM structures, and drawing release approvals in compliance with ISO 9001 document control requirements.</p>
+      </div>
+
+      <div class="comp-card fade-up fade-up-delay-2">
+        <span class="comp-icon">🌐</span>
+        <h4>Cross-Border Engineering Collaboration</h4>
+        <p>Demonstrated capability to deliver engineering work within internationally distributed project teams. Experience collaborating with German engineering leads, interpreting DIN-compliant documentation, and adapting to European engineering communication standards.</p>
+      </div>
+
+      <div class="comp-card fade-up fade-up-delay-3">
+        <span class="comp-icon">👷</span>
+        <h4>Technical Leadership</h4>
+        <p>Led a team of four design engineers, developed internal iLogic training programmes, authored eight engineering procedures, and participated in ISO 9001 quality audits — combining technical depth with team development responsibility.</p>
+      </div>
+
+      <div class="comp-card fade-up fade-up-delay-4">
+        <span class="comp-icon">📊</span>
+        <h4>Engineering Documentation & Standards</h4>
+        <p>Systematic production of technical drawing packages, material specifications, and engineering reports to recognised international standards. Drawing accuracy, revision discipline, and document traceability treated as core engineering deliverables.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================
+     CASE STUDIES
+     ============================================================ -->
+<section class="section section-alt" id="casestudies">
+  <div class="container">
+    <div class="section-header fade-up">
+      <span class="section-tag">Project Evidence</span>
+      <h2>Engineering Case Studies</h2>
+      <p>Five detailed project records demonstrating engineering capability, problem-solving discipline, and quantifiable outcomes across industrial environments.</p>
+      <div class="divider"></div>
+    </div>
+
+    <div class="case-studies-wrapper">
+
+      <!-- Case Study 1 -->
+      <div class="case-study fade-up">
+        <div class="case-study-header">
+          <div class="case-num">01</div>
+          <div class="case-header-text">
+            <h3>CPQ-Integrated Parametric Automation System</h3>
+            <div class="case-tags">
+              <span class="case-tag">Automation Engineering</span>
+              <span class="case-tag">iLogic</span>
+              <span class="case-tag">CPQ Integration</span>
+              <span class="case-tag">Parametric Design</span>
+            </div>
+          </div>
+        </div>
+        <div class="case-body">
+          <div class="case-detail">
+            <h5>Situation</h5>
+            <p>The engineering team was manually configuring product variants from a catalogue of over 200 industrial equipment configurations. Each configuration required 4–6 hours of CAD work, drawing updates, and BOM entry — creating a chronic bottleneck in order fulfilment and introducing frequent dimensional errors.</p>
+          </div>
+          <div class="case-detail">
+            <h5>Task</h5>
+            <p>Design and implement a fully automated configuration system that would accept customer-defined parameters from the CPQ platform and automatically generate validated CAD models, production drawings, and structured BOMs without manual CAD intervention for standard product families.</p>
+          </div>
+          <div class="case-detail">
+            <h5>Engineering Actions</h5>
+            <ul>
+              <li>Audited and restructured the entire parametric model architecture for the product family</li>
+              <li>Developed a comprehensive iLogic rule library covering geometry, constraint logic, and drawing view generation</li>
+              <li>Built a parameter mapping layer between the CPQ output schema and the Inventor model parameters</li>
+              <li>Implemented automated BOM generation with direct SAP write integration</li>
+              <li>Created a validation framework with automated geometry checks before drawing release</li>
+              <li>Authored full technical documentation and delivered team training on the system</li>
+            </ul>
+          </div>
+          <div class="case-detail">
+            <h5>Engineering Actions (cont.)</h5>
+            <ul>
+              <li>Conducted iterative testing across 50+ product configurations to validate output accuracy</li>
+              <li>Established error-handling routines for out-of-range parameter inputs</li>
+              <li>Coordinated with the SAP team to verify BOM import fidelity</li>
+              <li>Delivered the system within an 8-week implementation timeline</li>
+            </ul>
+          </div>
+          <div class="case-kpis">
+            <div class="case-kpi">
+              <span class="case-kpi-val">85%</span>
+              <span class="case-kpi-label">Reduction in Configuration Engineering Time</span>
+            </div>
+            <div class="case-kpi">
+              <span class="case-kpi-val">&lt;30min</span>
+              <span class="case-kpi-label">Order-to-Drawing Cycle Time</span>
+            </div>
+            <div class="case-kpi">
+              <span class="case-kpi-val">&gt;98%</span>
+              <span class="case-kpi-label">SAP BOM Accuracy Achieved</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Case Study 2 -->
+      <div class="case-study fade-up">
+        <div class="case-study-header">
+          <div class="case-num">02</div>
+          <div class="case-header-text">
+            <h3>ECN Workflow Optimisation & Error Reduction Programme</h3>
+            <div class="case-tags">
+              <span class="case-tag">Change Management</span>
+              <span class="case-tag">PDM / PLM</span>
+              <span class="case-tag">Process Engineering</span>
+              <span class="case-tag">ISO 9001</span>
+            </div>
+          </div>
+        </div>
+        <div class="case-body">
+          <div class="case-detail">
+            <h5>Situation</h5>
+            <p>The engineering change process was managed through a combination of email chains, spreadsheets, and inconsistent drawing revision practices. Approximately 30% of engineering change notices contained documentation errors — incorrect revision references, incomplete BOM updates, or missing approval signatures — causing production holds and rework costs.</p>
+          </div>
+          <div class="case-detail">
+            <h5>Task</h5>
+            <p>Redesign the ECN workflow within the Autodesk Vault PDM environment to enforce process discipline, eliminate documentation gaps, and integrate directly with SAP BOM management — delivering a fully traceable change record from initiation to production release.</p>
+          </div>
+          <div class="case-detail">
+            <h5>Engineering Actions</h5>
+            <ul>
+              <li>Mapped the complete existing change process and identified 14 distinct failure points</li>
+              <li>Redesigned lifecycle states and transition conditions within Vault to enforce mandatory review gates</li>
+              <li>Created standardised ECN/ECR document templates with mandatory field validation</li>
+              <li>Implemented automated notification routing for approval workflows</li>
+              <li>Established direct BOM synchronisation triggers between Vault and SAP upon change approval</li>
+              <li>Authored two formal engineering procedures covering the new workflow</li>
+            </ul>
+          </div>
+          <div class="case-detail">
+            <h5>Engineering Actions (cont.)</h5>
+            <ul>
+              <li>Conducted team training sessions covering the redesigned process</li>
+              <li>Monitored error rates over a 90-day period post-implementation</li>
+              <li>Presented workflow performance data during ISO 9001 internal audit</li>
+              <li>Managed over 500 engineering changes personally through the improved system</li>
+            </ul>
+          </div>
+          <div class="case-kpis">
+            <div class="case-kpi">
+              <span class="case-kpi-val">80%</span>
+              <span class="case-kpi-label">Reduction in ECN Documentation Errors</span>
+            </div>
+            <div class="case-kpi">
+              <span class="case-kpi-val">500+</span>
+              <span class="case-kpi-label">Engineering Changes Processed</span>
+            </div>
+            <div class="case-kpi">
+              <span class="case-kpi-val">100%</span>
+              <span class="case-kpi-label">Audit Compliance Achieved</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Case Study 3 -->
+      <div class="case-study fade-up">
+        <div class="case-study-header">
+          <div class="case-num">03</div>
+          <div class="case-header-text">
+            <h3>Clinker Cooler Mechanical System Design — German Collaboration</h3>
+            <div class="case-tags">
+              <span class="case-tag">Heavy Industrial Design</span>
+              <span class="case-tag">Cement Industry</span>
+              <span class="case-tag">DIN Standards</span>
+              <span class="case-tag">German Engineering</span>
+            </div>
+          </div>
+        </div>
+        <div class="case-body">
+          <div class="case-detail">
+            <h5>Situation</h5>
+            <p>A cement plant expansion project required the full mechanical design of a clinker cooler system in collaboration with a German engineering partner. The project involved coordinating across two engineering offices, interpreting DIN-standard reference documentation, and delivering a fabrication-ready drawing package meeting the German partner's technical requirements.</p>
+          </div>
+          <div class="case-detail">
+            <h5>Task</h5>
+            <p>Lead the mechanical design of the clinker cooler package — covering structural supports, grate drive assemblies, air distribution chambers, and sealing systems — while maintaining alignment with the German engineering team's design intent and documentation standards.</p>
+          </div>
+          <div class="case-detail">
+            <h5>Engineering Actions</h5>
+            <ul>
+              <li>Interpreted German reference design specifications and translated requirements into local fabrication drawings</li>
+              <li>Designed structural steel framework supporting the cooler grate mechanism under thermal load conditions</li>
+              <li>Produced detailed sub-assembly and component drawings in compliance with DIN projection standards</li>
+              <li>Coordinated weekly technical alignment meetings with the German engineering lead</li>
+              <li>Managed cross-office revision cycles ensuring design intent was preserved through changes</li>
+              <li>Delivered complete fabrication drawing package ahead of schedule</li>
+            </ul>
+          </div>
+          <div class="case-detail">
+            <h5>Engineering Actions (cont.)</h5>
+            <ul>
+              <li>Performed tolerance stack analysis on critical grate clearance dimensions</li>
+              <li>Liaised with the local fabrication shop to address workshop queries</li>
+              <li>Provided as-built documentation updates based on site feedback</li>
+              <li>Maintained full drawing register and revision log throughout project lifecycle</li>
+            </ul>
+          </div>
+          <div class="case-kpis">
+            <div class="case-kpi">
+              <span class="case-kpi-val">180+</span>
+              <span class="case-kpi-label">Fabrication Drawings Delivered</span>
+            </div>
+            <div class="case-kpi">
+              <span class="case-kpi-val">100%</span>
+              <span class="case-kpi-label">On-Schedule Delivery</span>
+            </div>
+            <div class="case-kpi">
+              <span class="case-kpi-val">DIN</span>
+              <span class="case-kpi-label">Standards Compliance Maintained</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Case Study 4 -->
+      <div class="case-study fade-up">
+        <div class="case-study-header">
+          <div class="case-num">04</div>
+          <div class="case-header-text">
+            <h3>Water Treatment Facility Mechanical Package</h3>
+            <div class="case-tags">
+              <span class="case-tag">Water Treatment</span>
+              <span class="case-tag">Mechanical Package Design</span>
+              <span class="case-tag">Process Equipment</span>
+              <span class="case-tag">GCC Infrastructure</span>
+            </div>
+          </div>
+        </div>
+        <div class="case-body">
+          <div class="case-detail">
+            <h5>Situation</h5>
+            <p>A large-scale water treatment infrastructure project in the GCC required a complete mechanical design package covering process vessel supports, pump and motor base frame designs, pipe rack structures, and equipment access platforms. The project had a compressed design timeline with a hard fabrication start date.</p>
+          </div>
+          <div class="case-detail">
+            <h5>Task</h5>
+            <p>Deliver the full mechanical design drawing package for the water treatment facility's process equipment scope — from detailed component models through to fully dimensioned fabrication drawings — within a 14-week design programme.</p>
+          </div>
+          <div class="case-detail">
+            <h5>Engineering Actions</h5>
+            <ul>
+              <li>Developed the 3D equipment layout model in Autodesk Inventor covering all major equipment items</li>
+              <li>Designed structural base frames for 12 pump and motor sets with anchor bolt patterns</li>
+              <li>Produced pipe rack support structures with load case documentation</li>
+              <li>Designed maintenance access platforms and ladders to safety standards</li>
+              <li>Generated full 2D fabrication drawing set from the 3D model with automated drawing views</li>
+              <li>Maintained the complete BOM in Vault with material specifications</li>
+            </ul>
+          </div>
+          <div class="case-detail">
+            <h5>Engineering Actions (cont.)</h5>
+            <ul>
+              <li>Coordinated with the civil team on anchor bolt interfaces and foundation loads</li>
+              <li>Addressed 40+ fabrication queries from the workshop during production phase</li>
+              <li>Produced equipment installation drawings for site construction team</li>
+              <li>Issued as-built drawing updates upon site verification</li>
+            </ul>
+          </div>
+          <div class="case-kpis">
+            <div class="case-kpi">
+              <span class="case-kpi-val">240+</span>
+              <span class="case-kpi-label">Drawings Produced</span>
+            </div>
+            <div class="case-kpi">
+              <span class="case-kpi-val">14 wk</span>
+              <span class="case-kpi-label">Design Programme Delivered</span>
+            </div>
+            <div class="case-kpi">
+              <span class="case-kpi-val">Zero</span>
+              <span class="case-kpi-label">Design Holds at Fabrication</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Case Study 5 -->
+      <div class="case-study fade-up">
+        <div class="case-study-header">
+          <div class="case-num">05</div>
+          <div class="case-header-text">
+            <h3>PDM Documentation Standardisation Programme</h3>
+            <div class="case-tags">
+              <span class="case-tag">PDM Administration</span>
+              <span class="case-tag">Document Control</span>
+              <span class="case-tag">ISO 9001</span>
+              <span class="case-tag">Process Improvement</span>
+            </div>
+          </div>
+        </div>
+        <div class="case-body">
+          <div class="case-detail">
+            <h5>Situation</h5>
+            <p>The engineering department operated with inconsistent drawing title block standards, non-uniform file naming conventions, and an Autodesk Vault structure that had grown organically without governance. This created difficulties in file retrieval, increased revision errors, and resulted in recurring non-conformances during ISO 9001 document control audits.</p>
+          </div>
+          <div class="case-detail">
+            <h5>Task</h5>
+            <p>Establish and implement a comprehensive PDM documentation standard covering file naming, vault folder structure, drawing title block requirements, revision state definitions, and controlled document release procedures — aligned with ISO 9001 Section 7.5 requirements.</p>
+          </div>
+          <div class="case-detail">
+            <h5>Engineering Actions</h5>
+            <ul>
+              <li>Audited the existing Vault structure and catalogued all non-conforming practices</li>
+              <li>Designed a new standardised folder hierarchy and file naming schema</li>
+              <li>Developed uniform drawing title block templates for all document types</li>
+              <li>Defined lifecycle states and transition rules for each document category</li>
+              <li>Authored six formal engineering procedures covering document control processes</li>
+              <li>Led migration of historical drawing archive to the new structure</li>
+            </ul>
+          </div>
+          <div class="case-detail">
+            <h5>Engineering Actions (cont.)</h5>
+            <ul>
+              <li>Delivered training programme to all four design engineers</li>
+              <li>Presented the new standard to quality management during ISO 9001 internal audit</li>
+              <li>Monitored compliance over a 60-day period with weekly review checkpoints</li>
+              <li>Zero document control non-conformances recorded in the subsequent external audit</li>
+            </ul>
+          </div>
+          <div class="case-kpis">
+            <div class="case-kpi">
+              <span class="case-kpi-val">6</span>
+              <span class="case-kpi-label">Engineering Procedures Authored</span>
+            </div>
+            <div class="case-kpi">
+              <span class="case-kpi-val">Zero</span>
+              <span class="case-kpi-label">Non-Conformances in External Audit</span>
+            </div>
+            <div class="case-kpi">
+              <span class="case-kpi-val">100%</span>
+              <span class="case-kpi-label">Team Compliance Achieved</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================
+     DESIGN METHODOLOGY
+     ============================================================ -->
+<section class="section" id="methodology">
+  <div class="container">
+    <div class="section-header fade-up">
+      <span class="section-tag">Engineering Philosophy</span>
+      <h2>Design Methodology</h2>
+      <p>A disciplined, repeatable engineering approach developed across nine years of industrial practice — from design intent through fabrication release.</p>
+      <div class="divider"></div>
+    </div>
+
+    <div class="methodology-grid">
+      <div class="method-blocks">
+
+        <div class="method-block fade-up fade-up-delay-1">
+          <h4>Design for Manufacture Philosophy</h4>
+          <p>Every design decision is evaluated against its fabrication consequence. Weld access, machining clearances, material availability, and assembly sequence are considered during the modelling phase — not after the drawing is issued. This discipline eliminates the majority of workshop queries before they arise and reduces manufactured cost without compromising structural intent.</p>
+        </div>
+
+        <div class="method-block fade-up fade-up-delay-2">
+          <h4>Parametric Modelling Architecture</h4>
+          <p>CAD models are constructed as structured parametric systems — not static geometry. Every dimension that governs product behaviour is exposed as a named parameter, every feature is constrained by design intent, and every variant relationship is traceable to the master model. This architecture enables automation, accelerates design change, and maintains geometric integrity across the full product family.</p>
+        </div>
+
+        <div class="method-block fade-up fade-up-delay-3">
+          <h4>Drawing Release Workflow</h4>
+          <p>Drawing release is treated as an engineering checkpoint — not an administrative formality. Each drawing undergoes a structured self-check against dimension completeness, title block accuracy, revision correctness, and BOM correspondence before submission for approval. No drawing leaves the design environment without passing this gate.</p>
+        </div>
+
+        <div class="method-block fade-up fade-up-delay-4">
+          <h4>Engineering Change Discipline</h4>
+          <p>Engineering changes are initiated with a documented impact assessment covering drawing revisions, BOM modifications, and downstream fabrication implications. Changes are tracked through a formal ECN reference system with mandatory approval gates before release. The change record is maintained in the PDM system as a permanent audit trail.</p>
+        </div>
+
+      </div>
+
+      <!-- Workflow Diagram -->
+      <div class="fade-up fade-up-delay-2">
+        <div class="workflow-diagram">
+          <h4>Drawing Release Workflow</h4>
+          <div class="workflow-steps">
+
+            <div class="workflow-step">
+              <div class="step-dot">01</div>
+              <div class="step-content">
+                <h5>Design Intent Definition</h5>
+                <p>Capture functional requirements, loading conditions, interface constraints, and fabrication standards before modelling begins.</p>
+              </div>
+            </div>
+
+            <div class="workflow-step">
+              <div class="step-dot">02</div>
+              <div class="step-content">
+                <h5>Parametric Model Construction</h5>
+                <p>Build the 3D model with structured parametric architecture, named dimensions, and DFM-aware feature design.</p>
+              </div>
+            </div>
+
+            <div class="workflow-step">
+              <div class="step-dot">03</div>
+              <div class="step-content">
+                <h5>Drawing Generation & Annotation</h5>
+                <p>Generate 2D views from the 3D model, apply GD&T annotations, material specifications, and welding symbols.</p>
+              </div>
+            </div>
+
+            <div class="workflow-step">
+              <div class="step-dot">04</div>
+              <div class="step-content">
+                <h5>Self-Check & Peer Review</h5>
+                <p>Systematic check against completeness checklist. Peer review for dimensional correctness and standard compliance.</p>
+              </div>
+            </div>
+
+            <div class="workflow-step">
+              <div class="step-dot">05</div>
+              <div class="step-content">
+                <h5>PDM Submission & Approval</h5>
+                <p>Drawing submitted in Vault for formal approval. Lifecycle state transitioned through review and approved states.</p>
+              </div>
+            </div>
+
+            <div class="workflow-step">
+              <div class="step-dot">06</div>
+              <div class="step-content">
+                <h5>Release & BOM Synchronisation</h5>
+                <p>Approved drawing released to production. BOM automatically synchronised to SAP upon release state transition.</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================
+     AUTOMATION ENGINEERING
+     ============================================================ -->
+<section class="section section-alt" id="automation">
+  <div class="container">
+    <div class="section-header fade-up">
+      <span class="section-tag">Automation Expertise</span>
+      <h2>Automation Engineering</h2>
+      <p>Advanced CAD and engineering process automation capability — from iLogic rule architecture to full CPQ-integrated design pipelines.</p>
+      <div class="divider"></div>
+    </div>
+
+    <div class="auto-grid">
+      <div class="auto-features">
+
+        <div class="auto-feature fade-up fade-up-delay-1">
+          <div class="auto-feature-icon">⚡</div>
+          <div>
+            <h4>iLogic Rule Development</h4>
+            <p>Advanced development of Autodesk Inventor iLogic rules governing geometry suppression, parameter cascading, sub-assembly configuration, and drawing view automation. Rules are structured with modular architecture for maintainability and tested against full parameter boundary conditions.</p>
+          </div>
+        </div>
+
+        <div class="auto-feature fade-up fade-up-delay-2">
+          <div class="auto-feature-icon">🔗</div>
+          <div>
+            <h4>CPQ Integration Architecture</h4>
+            <p>Design and implementation of the integration layer between Configure-Price-Quote platforms and the Autodesk Inventor CAD environment. Parameter mapping, schema validation, and error-handling routines ensure reliable automated model generation from commercial configuration data.</p>
+          </div>
+        </div>
+
+        <div class="auto-feature fade-up fade-up-delay-3">
+          <div class="auto-feature-icon">📐</div>
+          <div>
+            <h4>Automated Drawing Creation</h4>
+            <p>Drawing automation pipelines that generate complete dimensioned drawing sets from parametric models — including view placement, annotation, title block population, and drawing file management — reducing drawing production time by up to 85% for standard product families.</p>
+          </div>
+        </div>
+
+        <div class="auto-feature fade-up fade-up-delay-4">
+          <div class="auto-feature-icon">✅</div>
+          <div>
+            <h4>Model Validation Frameworks</h4>
+            <p>Automated geometry validation routines that check dimensional consistency, clearance conditions, and parameter integrity before any drawing is released. Validation failures are logged with descriptive error codes, enabling rapid diagnosis and correction.</p>
+          </div>
+        </div>
+
+        <div class="auto-feature fade-up fade-up-delay-1">
+          <div class="auto-feature-icon">📦</div>
+          <div>
+            <h4>Engineering Data Automation</h4>
+            <p>Automated BOM extraction, SAP write integration, and Vault lifecycle management routines that eliminate manual data entry between engineering and ERP systems — achieving greater than 98% BOM accuracy and removing a significant source of production errors.</p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Pipeline Diagram -->
+      <div class="fade-up fade-up-delay-2">
+        <div class="pipeline-container">
+          <h4>Automation Engineering Pipeline</h4>
+          <div class="pipeline">
+
+            <div class="pipeline-node">
+              <div class="pipeline-node-icon">🛒</div>
+              <div class="pipeline-node-text">
+                <h5>CPQ Platform</h5>
+                <p>Customer configuration inputs and commercial parameters</p>
+              </div>
+            </div>
+
+            <div class="pipeline-arrow">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/>
+              </svg>
+            </div>
+
+            <div class="pipeline-node">
+              <div class="pipeline-node-icon">📤</div>
+              <div class="pipeline-node-text">
+                <h5>Parameter Export & Mapping</h5>
+                <p>Schema validation and parameter translation layer</p>
+              </div>
+            </div>
+
+            <div class="pipeline-arrow">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/>
+              </svg>
+            </div>
+
+            <div class="pipeline-node">
+              <div class="pipeline-node-icon">⚙️</div>
+              <div class="pipeline-node-text">
+                <h5>CAD Model Generation</h5>
+                <p>iLogic rule execution — geometry, constraints, variants</p>
+              </div>
+            </div>
+
+            <div class="pipeline-arrow">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/>
+              </svg>
+            </div>
+
+            <div class="pipeline-node">
+              <div class="pipeline-node-icon">📄</div>
+              <div class="pipeline-node-text">
+                <h5>Drawing Creation</h5>
+                <p>Automated view generation, annotation, and title block population</p>
+              </div>
+            </div>
+
+            <div class="pipeline-arrow">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/>
+              </svg>
+            </div>
+
+            <div class="pipeline-node">
+              <div class="pipeline-node-icon">📋</div>
+              <div class="pipeline-node-text">
+                <h5>BOM Extraction</h5>
+                <p>Structured BOM generated from model assembly hierarchy</p>
+              </div>
+            </div>
+
+            <div class="pipeline-arrow">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/>
+              </svg>
+            </div>
+
+            <div class="pipeline-node">
+              <div class="pipeline-node-icon">🏢</div>
+              <div class="pipeline-node-text">
+                <h5>SAP Integration</h5>
+                <p>Automated BOM write to SAP ERP — zero manual data entry</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================
+     LEADERSHIP
+     ============================================================ -->
+<section class="section" id="leadership">
+  <div class="container">
+    <div class="section-header fade-up">
+      <span class="section-tag">Technical Leadership</span>
+      <h2>Engineering Leadership</h2>
+      <p>Demonstrated ability to lead engineering teams, develop technical capability, and establish process discipline within quality management systems.</p>
+      <div class="divider"></div>
+    </div>
+
+    <div class="leadership-grid">
+
+      <div class="lead-card fade-up fade-up-delay-1">
+        <span class="lead-icon">👷</span>
+        <span class="lead-value">4</span>
+        <span class="lead-label">Engineers Led</span>
+        <p class="lead-desc">Managed a team of four mechanical design engineers, coordinating workloads, reviewing deliverables, and supporting technical development across the design group.</p>
+      </div>
+
+      <div class="lead-card fade-up fade-up-delay-2">
+        <span class="lead-icon">🎓</span>
+        <span class="lead-value">1</span>
+        <span class="lead-label">iLogic Training Programme Developed</span>
+        <p class="lead-desc">Designed and delivered a structured iLogic automation training programme for the engineering team, covering rule architecture, parameter logic, and drawing automation techniques.</p>
+      </div>
+
+      <div class="lead-card fade-up fade-up-delay-3">
+        <span class="lead-icon">📋</span>
+        <span class="lead-value">8</span>
+        <span class="lead-label">Engineering Procedures Authored</span>
+        <p class="lead-desc">Authored eight formal engineering procedures covering ECN workflow, drawing release discipline, PDM file management, and CAD modelling standards — forming the departmental quality system backbone.</p>
+      </div>
+
+      <div class="lead-card fade-up fade-up-delay-4">
+        <span class="lead-icon">🏆</span>
+        <span class="lead-value">ISO</span>
+        <span class="lead-label">9001 Audit Participation</span>
+        <p class="lead-desc">Active participant in ISO 9001 internal and external quality audits — presenting engineering documentation systems, demonstrating process compliance, and contributing to corrective action responses.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================
+     INTERNATIONAL PROFILE
+     ============================================================ -->
+<section class="section section-alt" id="international">
+  <div class="container">
+    <div class="section-header fade-up">
+      <span class="section-tag">Global Engineering Capability</span>
+      <h2>International Engineering Profile</h2>
+      <p>Cross-border engineering experience, international standards familiarity, and deliberate preparation for engineering practice in the German industrial environment.</p>
+      <div class="divider"></div>
+    </div>
+
+    <div class="intl-grid">
+      <div class="intl-features">
+
+        <div class="intl-feature fade-up fade-up-delay-1">
+          <div class="intl-feature-icon">🇩🇪</div>
+          <div>
+            <h4>German Engineering Collaboration</h4>
+            <p>Delivered a major industrial project in direct collaboration with German engineering leads — interpreting DIN-compliant reference documentation, coordinating design reviews across time zones, and aligning drawing outputs with German technical standards. This experience provided practical exposure to German engineering rigour, precision culture, and documentation discipline.</p>
+          </div>
+        </div>
+
+        <div class="intl-feature fade-up fade-up-delay-2">
+          <div class="intl-feature-icon">📐</div>
+          <div>
+            <h4>DIN Documentation Standards</h4>
+            <p>Working familiarity with DIN drawing standards — including projection method, tolerancing notation, surface finish symbols, and weld representation — acquired through hands-on project work with German engineering partners. Continuing to deepen knowledge through self-directed technical study of DIN standard publications.</p>
+          </div>
+        </div>
+
+        <div class="intl-feature fade-up fade-up-delay-3">
+          <div class="intl-feature-icon">🌍</div>
+          <div>
+            <h4>GCC Industrial Engineering Experience</h4>
+            <p>Extensive project delivery experience across the GCC region — covering infrastructure, industrial facilities, and process plant engineering for clients in the water, cement, and energy sectors. Proven capability to navigate multi-stakeholder projects, compressed timelines, and stringent client technical standards in the Gulf industrial environment.</p>
+          </div>
+        </div>
+
+        <div class="intl-feature fade-up fade-up-delay-4">
+          <div class="intl-feature-icon">✈️</div>
+          <div>
+            <h4>Relocation Readiness</h4>
+            <p>Fully prepared to relocate to Germany for the right engineering opportunity. Visa application readiness, accommodation research, and integration planning are actively in progress. Language development is ongoing with a structured A1–B1 progression programme underway.</p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Language Box -->
+      <div class="fade-up fade-up-delay-2">
+        <div class="lang-box">
+          <h4>Language Proficiency</h4>
+          <div class="lang-items">
+
+            <div class="lang-item">
+              <div class="lang-row">
+                <span class="lang-name">Tamil</span>
+                <span class="lang-level native">Native</span>
+              </div>
+              <div class="lang-bar-bg">
+                <div class="lang-bar-fill" data-width="100"></div>
+              </div>
+              <span class="lang-note">Mother tongue — full professional and technical fluency</span>
+            </div>
+
+            <div class="lang-item">
+              <div class="lang-row">
+                <span class="lang-name">English</span>
+                <span class="lang-level c1">C1 Professional</span>
+              </div>
+              <div class="lang-bar-bg">
+                <div class="lang-bar-fill" data-width="92"></div>
+              </div>
+              <span class="lang-note">Full professional working proficiency — engineering documentation, client communication, international collaboration</span>
+            </div>
+
+            <div class="lang-item">
+              <div class="lang-row">
+                <span class="lang-name">German</span>
+                <span class="lang-level progress">A1 → Target B1</span>
+              </div>
+              <div class="lang-bar-bg">
+                <div class="lang-bar-fill" data-width="22"></div>
+              </div>
+              <span class="lang-note">Active structured learning programme in progress — targeting B1 professional proficiency for German workplace readiness</span>
+            </div>
+
+          </div>
+
+          <div class="relocation-box">
+            <span style="font-size:1.6rem;">📍</span>
+            <p><strong>Relocation Ready:</strong> Available for engineering positions in Germany and GCC. Full mobility — open to München, Stuttgart, Hamburg, Frankfurt, Düsseldorf, and surrounding industrial regions.</p>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================
+     EXECUTIVE SUMMARY
+     ============================================================ -->
+<section class="section exec-summary" id="summary">
+  <div class="container">
+    <div class="section-header fade-up" style="color: white;">
+      <span class="section-tag" style="color: rgba(255,255,255,0.6); background: rgba(255,255,255,0.08); border-color: rgba(255,255,255,0.15);">Recruiter Profile</span>
+      <h2 style="color: white;">Executive Summary</h2>
+      <p style="color: rgba(255,255,255,0.5);">A printable recruiter snapshot summarising professional profile, achievements, technical strengths, and target roles.</p>
+      <div class="divider"></div>
+    </div>
+
+    <div class="exec-inner fade-up">
+
+      <div class="exec-top">
+        <div>
+          <div class="exec-name">Anandaraj Ganesan</div>
+          <div class="exec-title-text">Mechanical Design & Product Automation Engineer</div>
+          <div style="margin-top: 12px; display: flex; gap: 10px; flex-wrap: wrap; position: relative;">
+            <span class="badge">Heavy Industrial Systems</span>
+            <span class="badge">Parametric Design</span>
+            <span class="badge badge-green">CPQ Automation</span>
+            <span class="badge">PDM / PLM</span>
+          </div>
+        </div>
+        <div class="exec-years-box">
+          <span class="exec-years-val">9+</span>
+          <span class="exec-years-label">Years Experience</span>
+        </div>
+      </div>
+
+      <div class="exec-body">
+
+        <div class="exec-section">
+          <h4>Professional Profile</h4>
+          <p>A senior mechanical design and automation engineer with nine years of experience delivering complex industrial systems in the cement, water treatment, material handling, and process plant sectors. Specialist in parametric CAD engineering, iLogic-based design automation, CPQ integration, and PDM/PLM environment operation. Combines deep technical capability with process discipline and a track record of measurable engineering improvement.</p>
+        </div>
+
+        <div class="exec-section">
+          <h4>Key Achievements</h4>
+          <ul>
+            <li>Implemented a CPQ-integrated automation system reducing configuration time by 85%</li>
+            <li>Managed 500+ engineering changes with 80% reduction in documentation errors</li>
+            <li>Delivered 400+ engineering drawings across major industrial projects</li>
+            <li>Collaborated with German engineering teams on DIN-standard industrial packages</li>
+            <li>Achieved zero ECN non-conformances in ISO 9001 external audit</li>
+            <li>Authored 8 engineering procedures adopted as departmental standards</li>
+            <li>Designed 5 major industrial mechanical systems from concept to fabrication</li>
+          </ul>
+        </div>
+
+        <div class="exec-section">
+          <h4>Technical Strengths</h4>
+          <ul>
+            <li>Autodesk Inventor — Expert level parametric modelling and automation</li>
+            <li>iLogic rule development — advanced rule architecture and scripting</li>
+            <li>AutoCAD — Expert 2D/3D technical drawing production</li>
+            <li>Autodesk Vault — PDM administration and lifecycle management</li>
+            <li>SAP BOM — structured BOM management and ERP integration</li>
+            <li>CPQ integration — parameter mapping and automated generation pipelines</li>
+            <li>ISO 9001 QMS — process documentation and audit participation</li>
+            <li>DIN Standards — working familiarity from German collaboration</li>
+          </ul>
+        </div>
+
+        <div class="exec-section">
+          <h4>Professional Characteristics</h4>
+          <ul>
+            <li>Engineering precision — dimensional accuracy treated as non-negotiable</li>
+            <li>Process discipline — every deliverable released through a formal review gate</li>
+            <li>Automation mindset — engineering effort reduced through intelligent system design</li>
+            <li>Documentation rigour — complete, traceable records maintained throughout</li>
+            <li>International adaptability — proven cross-cultural engineering collaboration</li>
+            <li>Continuous development — active German language learning, DIN standards study</li>
+          </ul>
+        </div>
+
+        <div class="exec-roles">
+          <div style="grid-column: 1/-1; font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.18em; color: var(--primary); font-weight: 700; margin-bottom: 12px;">Target Engineering Roles</div>
+          <div class="exec-role">Mechanical Design Engineer</div>
+          <div class="exec-role">CAD Konstrukteur</div>
+          <div class="exec-role">Entwicklungsingenieur</div>
+          <div class="exec-role">PLM / CAD Automation Engineer</div>
+          <div class="exec-role">Lead Mechanical Engineer</div>
+          <div class="exec-role">Konstruktionsingenieur</div>
+        </div>
+
+      </div>
+
+      <div class="exec-footer">
+        <p><strong>Target Markets:</strong> Germany (priority) · GCC Industrial Sector</p>
+        <div class="footer-divider"></div>
+        <p><strong>Availability:</strong> Open to immediate discussions · Relocation ready</p>
+        <div class="footer-divider"></div>
+        <p><strong>Languages:</strong> Arabic (Native) · English (C1) · German (Active Learning)</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================
+     CONTACT
+     ============================================================ -->
+<section class="contact-section" id="contact">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="contact-left fade-up">
+        <span class="section-tag" style="color: var(--primary-light); background: rgba(46,94,142,0.15); border-color: rgba(46,94,142,0.3);">Get In Touch</span>
+        <h2 style="margin-top: 14px;">Let's Build Something Exceptional Together</h2>
+        <p>
+          I am actively seeking senior mechanical design and automation engineering roles in Germany and the GCC region. Whether you are a recruiter, engineering manager, or industry professional, I welcome the conversation.
+        </p>
+        <p class="contact-closing">
+          "Open to engineering opportunities in Germany and GCC — bringing precision design, automation expertise, and industrial system experience to your team."
+        </p>
+        <div style="margin-top: 28px; display: flex; gap: 12px; flex-wrap: wrap;">
+          <a href="#summary" class="btn btn-primary" style="font-size: 0.82rem; padding: 10px 20px;">
+            Download Full Profile
+          </a>
+          <a href="mailto:anandaraj.ganes@gmail.com" class="btn btn-outline" style="font-size: 0.82rem; padding: 10px 20px;">
+            Send Direct Email
+          </a>
+        </div>
+      </div>
+
+      <div class="contact-cards fade-up fade-up-delay-2">
+
+        <div class="contact-card">
+          <div class="contact-card-icon">📧</div>
+          <div>
+            <span class="contact-card-label">Email</span>
+            <span class="contact-card-value">anandaraj.ganes@gmail.com</span>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <div class="contact-card-icon">💼</div>
+          <div>
+            <span class="contact-card-label">LinkedIn</span>
+            <a href="https://www.linkedin.com/in/anandaraj-ganes/">https://www.linkedin.com/in/anandaraj-ganes/</a>
+            </span>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <div class="contact-card-icon">📍</div>
+          <div>
+            <span class="contact-card-label">Current Location</span>
+            <span class="contact-card-value">India — Relocation Ready for Germany and GCC</span>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <div class="contact-card-icon">🕐</div>
+          <div>
+            <span class="contact-card-label">Availability</span>
+            <span class="contact-card-value">Open to Immediate Discussions</span>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <div class="contact-card-icon">🌍</div>
+          <div>
+            <span class="contact-card-label">Target Markets</span>
+            <span class="contact-card-value">Germany (Priority) · GCC Industrial Sector</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================
+     FOOTER
+     ============================================================ -->
+<footer>
+  <div class="footer-inner">
+    <p>© 2026 Anandaraj Ganesan — Mechanical Design & Product Automation Engineer</p>
+    <div class="footer-divider"></div>
+    <!-- <p>Heavy Industrial Systems · Parametric Design · Engineering Automation</p> -->
+    <div class="footer-divider"></div>
+    <!-- <p>Designed for senior engineering roles in Germany and GCC</p> -->
+  </div>
+</footer>
+
+
+<!-- ============================================================
+     JAVASCRIPT
+     ============================================================ -->
+<script>
+  /* ── Hamburger Menu ───────────────────────────────────────── */
+  const hamburger = document.getElementById('hamburger');
+  const mobileMenu = document.getElementById('mobileMenu');
+
+  hamburger.addEventListener('click', () => {
+    hamburger.classList.toggle('open');
+    mobileMenu.classList.toggle('open');
+  });
+
+  /* Close mobile menu when a link is clicked */
+  document.querySelectorAll('.mobile-menu a').forEach(link => {
+    link.addEventListener('click', () => {
+      hamburger.classList.remove('open');
+      mobileMenu.classList.remove('open');
+    });
+  });
+
+  /* ── Sticky Nav Scroll Effect ─────────────────────────────── */
+  const nav = document.getElementById('mainNav');
+
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 60) {
+      nav.classList.add('scrolled');
+    } else {
+      nav.classList.remove('scrolled');
+    }
+  });
+
+  /* ── Active Nav Link Highlighting ────────────────────────── */
+  const sections = document.querySelectorAll('section[id]');
+  const navLinks = document.querySelectorAll('.nav-links a');
+
+  function highlightActiveLink() {
+    const scrollPos = window.scrollY + 100;
+
+    sections.forEach(section => {
+      const top    = section.offsetTop;
+      const bottom = top + section.offsetHeight;
+      const id     = section.getAttribute('id');
+
+      if (scrollPos >= top && scrollPos < bottom) {
+        navLinks.forEach(link => {
+          link.classList.remove('active');
+          if (link.getAttribute('href') === `#${id}`) {
+            link.classList.add('active');
+          }
+        });
+      }
+    });
+  }
+
+  window.addEventListener('scroll', highlightActiveLink);
+
+  /* ── Scroll Fade-Up Animations ───────────────────────────── */
+  const fadeElements = document.querySelectorAll('.fade-up');
+
+  const fadeObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        fadeObserver.unobserve(entry.target);
+      }
+    });
+  }, {
+    threshold: 0.1,
+    rootMargin: '0px 0px -50px 0px'
+  });
+
+  fadeElements.forEach(el => fadeObserver.observe(el));
+
+  /* ── Skill Bar Animations ────────────────────────────────── */
+  const skillBars = document.querySelectorAll('.skill-bar-fill');
+
+  const skillObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        const bar   = entry.target;
+        const width = bar.getAttribute('data-width');
+        setTimeout(() => {
+          bar.style.width = width + '%';
+        }, 200);
+        skillObserver.unobserve(bar);
+      }
+    });
+  }, {
+    threshold: 0.3
+  });
+
+  skillBars.forEach(bar => {
+    bar.style.width = '0%';
+    skillObserver.observe(bar);
+  });
+
+  /* ── Language Bar Animations ─────────────────────────────── */
+  const langBars = document.querySelectorAll('.lang-bar-fill');
+
+  const langObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        const bar   = entry.target;
+        const width = bar.getAttribute('data-width');
+        setTimeout(() => {
+          bar.style.width = width + '%';
+        }, 300);
+        langObserver.unobserve(bar);
+      }
+    });
+  }, {
+    threshold: 0.3
+  });
+
+  langBars.forEach(bar => {
+    bar.style.width = '0%';
+    langObserver.observe(bar);
+  });
+
+  /* ── KPI Counter Animation ───────────────────────────────── */
+  function animateCounter(element, target, duration, suffix) {
+    const start     = 0;
+    const startTime = performance.now();
+    const isDecimal = target % 1 !== 0;
+
+    function update(currentTime) {
+      const elapsed  = currentTime - startTime;
+      const progress = Math.min(elapsed / duration, 1);
+      const eased    = 1 - Math.pow(1 - progress, 4);
+      const current  = start + (target - start) * eased;
+
+      element.textContent = isDecimal
+        ? current.toFixed(1) + suffix
+        : Math.round(current) + suffix;
+
+      if (progress < 1) {
+        requestAnimationFrame(update);
+      }
+    }
+
+    requestAnimationFrame(update);
+  }
+
+  /* Observe KPI value elements */
+  const kpiValues = document.querySelectorAll('.kpi-value');
+
+  const kpiObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        const el   = entry.target;
+        const text = el.textContent.trim();
+
+        /* Only animate numeric KPIs */
+        const numericMatch = text.match(/^(\d+)/);
+        if (numericMatch) {
+          const num    = parseInt(numericMatch[1], 10);
+          const suffix = text.replace(numericMatch[1], '');
+          animateCounter(el, num, 1800, suffix);
+        }
+
+        kpiObserver.unobserve(el);
+      }
+    });
+  }, {
+    threshold: 0.5
+  });
+
+  kpiValues.forEach(el => kpiObserver.observe(el));
+
+  /* ── Case Study KPI Counter ──────────────────────────────── */
+  const caseKpiValues = document.querySelectorAll('.case-kpi-val');
+
+  const caseKpiObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        const el   = entry.target;
+        const text = el.textContent.trim();
+
+        /* Animate percentage values */
+        const percentMatch = text.match(/^(\d+)%$/);
+        if (percentMatch) {
+          const num = parseInt(percentMatch[1], 10);
+          animateCounter(el, num, 1500, '%');
+        }
+
+        /* Animate plain numeric values */
+        const plainMatch = text.match(/^(\d+)\+?$/);
+        if (plainMatch && !percentMatch) {
+          const hasPlus = text.includes('+');
+          const num     = parseInt(plainMatch[1], 10);
+          animateCounter(el, num, 1500, hasPlus ? '+' : '');
+        }
+
+        caseKpiObserver.unobserve(el);
+      }
+    });
+  }, {
+    threshold: 0.5
+  });
+
+  caseKpiValues.forEach(el => caseKpiObserver.observe(el));
+
+  /* ── About Stat Counter ──────────────────────────────────── */
+  const aboutStatVals = document.querySelectorAll('.about-stat-val');
+
+  const aboutStatObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        const el   = entry.target;
+        const text = el.textContent.trim();
+
+        const percentMatch = text.match(/^(\d+)%$/);
+        if (percentMatch) {
+          animateCounter(el, parseInt(percentMatch[1], 10), 1600, '%');
+        }
+
+        const numMatch = text.match(/^(\d+)\+?$/);
+        if (numMatch && !percentMatch) {
+          const hasPlus = text.includes('+');
+          animateCounter(el, parseInt(numMatch[1], 10), 1600, hasPlus ? '+' : '');
+        }
+
+        aboutStatObserver.unobserve(el);
+      }
+    });
+  }, {
+    threshold: 0.5
+  });
+
+  aboutStatVals.forEach(el => aboutStatObserver.observe(el));
+
+  /* ── Leadership Value Counter ────────────────────────────── */
+  const leadValues = document.querySelectorAll('.lead-value');
+
+  const leadObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        const el   = entry.target;
+        const text = el.textContent.trim();
+
+        const numMatch = text.match(/^(\d+)$/);
+        if (numMatch) {
+          animateCounter(el, parseInt(numMatch[1], 10), 1400, '');
+        }
+
+        leadObserver.unobserve(el);
+      }
+    });
+  }, {
+    threshold: 0.5
+  });
+
+  leadValues.forEach(el => leadObserver.observe(el));
+
+  /* ── Smooth Scroll for All Anchor Links ──────────────────── */
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+      const target = document.querySelector(this.getAttribute('href'));
+      if (target) {
+        e.preventDefault();
+        const offset = 72; /* Nav height offset */
+        const top    = target.getBoundingClientRect().top + window.scrollY - offset;
+        window.scrollTo({ top, behavior: 'smooth' });
+      }
+    });
+  });
+
+  /* ── Pipeline Node Hover Pulse ───────────────────────────── */
+  document.querySelectorAll('.pipeline-node').forEach((node, index) => {
+    node.style.animationDelay = `${index * 0.15}s`;
+  });
+
+  /* ── Comp Card Stagger on Scroll ─────────────────────────── */
+  const compCards = document.querySelectorAll('.comp-card');
+
+  compCards.forEach((card, index) => {
+    card.style.transitionDelay = `${(index % 4) * 0.08}s`;
+  });
+
+  /* ── Exec Summary Print Button ───────────────────────────── */
+  document.querySelectorAll('a[href="#summary"]').forEach(btn => {
+    if (btn.textContent.trim().includes('Download')) {
+      btn.addEventListener('click', function(e) {
+        e.preventDefault();
+        window.print();
+      });
+    }
+  });
+
+  /* ── Hero Grid Parallax ──────────────────────────────────── */
+  const heroBg = document.querySelector('.hero-bg');
+
+  if (heroBg) {
+    window.addEventListener('scroll', () => {
+      const scrollY = window.scrollY;
+      if (scrollY < window.innerHeight) {
+        heroBg.style.transform = `translateY(${scrollY * 0.3}px)`;
+      }
+    }, { passive: true });
+  }
+
+  /* ── Skill Category Hover Enhancement ───────────────────── */
+  document.querySelectorAll('.skill-category').forEach(card => {
+    card.addEventListener('mouseenter', () => {
+      card.querySelectorAll('.skill-bar-fill').forEach(bar => {
+        bar.style.background =
+          'linear-gradient(90deg, var(--primary-dark), var(--green))';
+      });
+    });
+    card.addEventListener('mouseleave', () => {
+      card.querySelectorAll('.skill-bar-fill').forEach(bar => {
+        bar.style.background =
+          'linear-gradient(90deg, var(--primary), var(--primary-light))';
+      });
+    });
+  });
+
+  /* ── Contact Card Ripple Effect ──────────────────────────── */
+  document.querySelectorAll('.contact-card').forEach(card => {
+    card.addEventListener('click', function() {
+      this.style.transform = 'translateX(8px)';
+      setTimeout(() => {
+        this.style.transform = '';
+      }, 200);
+    });
+  });
+
+  /* ── Initial Page Load Animation ────────────────────────── */
+  window.addEventListener('load', () => {
+    document.body.style.opacity = '0';
+    document.body.style.transition = 'opacity 0.5s ease';
+    setTimeout(() => {
+      document.body.style.opacity = '1';
+    }, 50);
+  });
+
+</script>
+
+</body>
+</html>
+          
